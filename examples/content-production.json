@@ -1,0 +1,1 @@
+{"name":"content-production","steps":[{"agent":"planner","id":"plan"},{"agent":"researcher","depends_on":["plan"],"id":"research"},{"agent":"writer","depends_on":["research"],"id":"draft","risk":"medium"},{"agent":"critic","depends_on":["draft"],"id":"critique"},{"agent":"publisher","depends_on":["critique"],"id":"publish","risk":"high"}]}
